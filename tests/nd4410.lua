@@ -8,6 +8,11 @@ for a = 0, #image // 2 - 1 do
 	mem:write_u16(a, image:byte(2 * a + 1) << 8 | image:byte(2 * a + 2))
 end
 cpu.state["PC"].value = tonumber("200", 8)
+-- the ADC's conversion gain and group switches, as their settings in the machine configuration
+if os.getenv("GAIN") then
+	manager.machine.ioport.ports[":adc:GAIN"].fields["Conversion gain"].user_value = tonumber(os.getenv("GAIN"))
+	manager.machine.ioport.ports[":adc:GROUP"].fields["Group"].user_value = tonumber(os.getenv("GROUP"))
+end
 
 local finish = tonumber(os.getenv("RUNTIME"))
 local started = false

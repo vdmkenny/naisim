@@ -53,6 +53,9 @@ analyser emulated in MAME.
 - In the emulated analyser, 60 s of Cs-137, Na-22 and Co-57 give the peaks at their channels, no
   channel with more counts than the pulse file holds, and 2 to 6% fewer counts in all: the pulses
   that came while the ADC was busy.
+- The pulse height analysis experiment of the ND4410 hardware manual (paragraph 3-19): Cs-137 with a
+  conversion gain of 1024 and the amplifier at 8 V for 1.0 MeV. The manual puts the 0.032 MeV peak
+  at channel 33 and the 0.662 MeV peak at channel 678; the emulated analyser has them at 33 and 677.
 
 ## Not modelled
 
