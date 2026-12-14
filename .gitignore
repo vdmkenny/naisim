@@ -1,0 +1,7 @@
+naisim
+work/
+reference/
+tests/*.bin
+tests/*.result
+tests/*.txt
+tests/cfg/
