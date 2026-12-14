@@ -69,7 +69,7 @@ for name, peaks in (('Cs-137', (661.657,)), ('Na-22', (511.0,)), ('Co-57', (122.
         top = max(window, key=lambda c: sum(got[c - 10:c + 11]))
         check(f'{name}: peak of {peak} keV', abs(top - channel) <= 12, f'channel {top}, want {channel}')
 
-# The pulse height analysis experiment of the ND4410 hardware manual (IM41-0056, paragraph 3-19): Cs-137, conversion gain
+# The pulse height analysis experiment of the ND4410 hardware manual (IM88-0428-00, paragraph 3-19): Cs-137, conversion gain
 # 1024, 1024 channels, the amplifier's gain set so that the 0.032 MeV peak is at channel 33 and the 0.662 MeV peak at
 # channel 678. That is 645 channels for 629.5 keV (K alpha 1 to the gamma ray), so 8 V at 1.0 MeV with the zero at 0.
 # The markers and the display of the manual's steps need the ND4410 program, which is not in the archive.
